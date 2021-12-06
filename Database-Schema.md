@@ -1,3 +1,5 @@
+![DBSchema](https://github.com/kenjulian/solo-clone/blob/main/frontend/images/Screen%20Shot%202021-12-06%20at%203.40.31%20PM.png)
+
 ## Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
