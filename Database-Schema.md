@@ -1,4 +1,4 @@
-Users
+##Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | PK, not null              |
@@ -8,7 +8,7 @@ Users
 | created_at    | timestamp     | not null                  |
 | updated_at    | timestamp     | not null                  |
 
-Songs
+##Songs
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
