@@ -15,12 +15,15 @@
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | userId        | integer       | not null, foreign-key     |
-| url           | varchar       | not null                  |
-| title         | varchar       | not null
+| picUrl        | varchar       | not null                  |
+| songUrl.      | varchar       | not null                  |   
+| title         | varchar       | not null                  |
 | created_at    | timestamp     | not null                  |
 | updated_at    | timestamp     | not null                  |
 
 * userId references users(id)
+        -one user can have many songs
+        -one song can only have one user
 
 ## Comments
 | Column name   | Data Type     | Details                   |
@@ -28,10 +31,11 @@
 | id            | integer       | not null, PK              |
 | userId        | integer       | not null, foreign-key     |
 | songId        | integer       | not null, foreign-key     |
-| content       | text          | not null
+| content       | text          | not null                  | 
 | created_at    | timestamp     | not null                  |
 | updated_at    | timestamp     | not null                  |
 
 * userId references users (id)
+     -one user can have many comments
 * songId references songs (id)
-
+     -one comment can only have one song
