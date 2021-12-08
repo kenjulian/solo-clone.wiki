@@ -1,4 +1,4 @@
-![DBSchema](backend/db/images/dbschema.png)
+![DBSchema](https://github.com/kenjulian/solo-clone/blob/1f1a4032ba95057b8a9ede1a9d9cd8a3e4a946fa/backend/db/images/dbschema.png)
 
 ## Users
 | Column name   | Data Type     | Details                   |
